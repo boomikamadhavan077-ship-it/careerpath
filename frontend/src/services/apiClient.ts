@@ -5,8 +5,8 @@ export const API_BASE_URL = (process.env.EXPO_PUBLIC_API_URL ?? 'http://localhos
   '',
 );
 
-const DEFAULT_TIMEOUT_MS = 20000;
-const UPLOAD_TIMEOUT_MS = 45000;
+const DEFAULT_TIMEOUT_MS = 70000;
+const UPLOAD_TIMEOUT_MS = 90000;
 
 export class ApiError extends Error {
   status: number;
