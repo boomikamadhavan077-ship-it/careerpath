@@ -46,6 +46,7 @@ export default function RegisterScreen() {
         email: values.email.trim(),
         password: values.password,
         options: {
+          emailRedirectTo: 'careerpath://login',
           data: { full_name: values.fullName.trim() },
         },
       });
